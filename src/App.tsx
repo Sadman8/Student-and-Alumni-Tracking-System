@@ -9,7 +9,7 @@ function App() {
   return (
     <AuthProvider>
       <EventProvider>
-        <Router>
+        <Router basename={import.meta.env.BASE_URL}>
           <Routes>
             <Route path="/login" element={<Login />} />
             <Route path="/dashboard" element={<Dashboard />} />
